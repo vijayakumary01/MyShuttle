@@ -1,0 +1,606 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "factoryName": {
+      "value": ""
+    },
+    "ls_azure_efa_connectionString": {
+      "value": ""
+    },
+    "ls_azureblob_shir_connectionString": {
+      "value": ""
+    },
+    "ls_azurecosmos_connectionString": {
+      "value": ""
+    },
+    "ls_azuresql_connectionString": {
+      "value": ""
+    },
+    "ls_azuresql_mng_inst_connectionString": {
+      "value": ""
+    },
+    "ls_azuresql_shir_connectionString": {
+      "value": ""
+    },
+    "ls_azuresql_source_connectionString": {
+      "value": ""
+    },
+    "ls_sqlserver_onprem_connectionString": {
+      "value": ""
+    },
+    "ls_azadx_shir_properties_typeProperties_endpoint": {
+      "value": ""
+    },
+    "ls_azadx_shir_properties_typeProperties_database": {
+      "value": ""
+    },
+    "ls_blob_general_properties_typeProperties_connectionString_secretName": {
+      "value": ""
+    },
+    "ls_blob_general_vnet_properties_typeProperties_connectionString_secretName": {
+      "value": ""
+    },
+    "ls_databricks_properties_typeProperties_existingClusterId": {
+      "value": ""
+    },
+    "ls_fs_gen_properties_typeProperties_host": {
+      "value": ""
+    },
+    "ls_fs_gen_properties_typeProperties_userId": {
+      "value": ""
+    },
+    "ls_kv_dop_properties_typeProperties_baseUrl": {
+      "value": ""
+    },
+    "ls_rest_api_properties_typeProperties_url": {
+      "value": ""
+    },
+    "ls_rest_api_properties_typeProperties_aadResourceId": {
+      "value": ""
+    },
+    "tr_adx_hrbo_fraud_fact_load_properties_pl_adx_hrbo_fraud_fact_load_parameters_dbr_job_cluster_version": {
+      "value": ""
+    },
+    "tr_adx_hrbo_fraud_fact_load_properties_pl_adx_hrbo_fraud_fact_load_parameters_dbr_job_cluster_node_type": {
+      "value": ""
+    },
+    "tr_adx_hrbo_fraud_fact_load_properties_pl_adx_hrbo_fraud_fact_load_parameters_dbr_job_cluster_driver_node_type": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_watermark_tbl_name": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_tgt_stg_table_nm": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_tgt_stg_schema": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_tgt_schema": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_proc_name": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_src_schema": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_src_proc_nm": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_tgt_tbl_name": {
+      "value": ""
+    },
+    "tr_bac_counted_date_to_rods_delta_load_properties_pl_bac_tax_fact_counted_delta_data_load_parameters_src_db_nm": {
+      "value": ""
+    },
+    "tr_dbr_taxfact_hive_load_daily_properties_pl_taxfact_dbr_hive_load_parameters_run_or_cancel": {
+      "value": {}
+    },
+    "tr_fin_to_trods_voided_properties_pl_voided_returns_load_parameters_target_table_name": {
+      "value": ""
+    },
+    "tr_fin_to_trods_voided_properties_pl_voided_returns_load_parameters_target_schema": {
+      "value": ""
+    },
+    "tr_fin_to_trods_voided_properties_pl_voided_returns_load_parameters_target_stg_table": {
+      "value": ""
+    },
+    "tr_fin_to_trods_voided_properties_pl_voided_returns_load_parameters_end_date": {
+      "value": ""
+    },
+    "tr_officeBulkApi_daily_properties_pl_officebulkapi_to_trods_parameters_source_table": {
+      "value": ""
+    },
+    "tr_officeBulkApi_daily_properties_pl_officebulkapi_to_trods_parameters_source_schema": {
+      "value": ""
+    },
+    "tr_officeBulkApi_daily_properties_pl_officebulkapi_to_trods_parameters_destination_schema_stg": {
+      "value": ""
+    },
+    "tr_officeBulkApi_daily_properties_pl_officebulkapi_to_trods_parameters_destination_stg_tbl": {
+      "value": ""
+    },
+    "tr_officeBulkApi_daily_properties_pl_officebulkapi_to_trods_parameters_destination_tbl": {
+      "value": ""
+    },
+    "tr_software_bridge_filing_info_data_to_tax_fact_properties_pl_software_bridge_taxfact_parameters_json": {
+      "value": []
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_notebook_path": {
+      "value": ""
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_tax_return_base_table_load": {
+      "value": []
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_months": {
+      "value": ""
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_tax_return_form_load": {
+      "value": []
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_tax_return_fact_subset_load": {
+      "value": []
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_tax_return_minitom_load": {
+      "value": []
+    },
+    "tr_taxfact_generic_hive_load_properties_pl_taxfact_generic_hive_load_parameters_hrbo_fact_load": {
+      "value": []
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_json": {
+      "value": []
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_runtype": {
+      "value": 0
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_json_TaxFact": {
+      "value": []
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_date_folder": {
+      "value": ""
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_src_table_nm_diag": {
+      "value": ""
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_src_blob_diag": {
+      "value": ""
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_start_date": {
+      "value": ""
+    },
+    "tr_txo_to_trods_properties_pl_txo_execution_master_parameters_end_date": {
+      "value": ""
+    },
+    "tr_txo_to_trods_efile_properties_pl_txo_efile_upsert_master_parameters_json": {
+      "value": []
+    },
+    "tr_txo_to_trods_efile_ty2026_properties_pl_txo_efile_upsert_master_ty2026_parameters_json": {
+      "value": []
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_json": {
+      "value": []
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_runtype": {
+      "value": 0
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_json_TaxFact": {
+      "value": []
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_date_folder": {
+      "value": ""
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_src_table_nm_diag": {
+      "value": ""
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_src_blob_diag": {
+      "value": ""
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_start_date": {
+      "value": ""
+    },
+    "tr_txo_to_trods_ty2026_properties_pl_txo_execution_master_ty2026_parameters_end_date": {
+      "value": ""
+    },
+    "tr_udm_to_trods_uc_delta_load_properties_pl_udm_uc_hive_generic_load_parameters_udm_generic_load": {
+      "value": []
+    },
+    "CloudSHIR-DOP_properties_typeProperties_linkedInfo_resourceId": {
+      "value": ""
+    },
+    "PE_DOP_DBR_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_DOP_DBR_properties_groupId": {
+      "value": ""
+    },
+    "PE_DOP_DBR_properties_fqdns": {
+      "value": []
+    },
+    "PE_EFA_FileStorage_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_EFA_FileStorage_properties_groupId": {
+      "value": ""
+    },
+    "PE_EFA_FileStorage_properties_fqdns": {
+      "value": []
+    },
+    "PE_TXO_SQLserver_01_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_TXO_SQLserver_01_properties_groupId": {
+      "value": ""
+    },
+    "PE_TXO_SQLserver_01_properties_fqdns": {
+      "value": []
+    },
+    "PE_TXO_SQLserver_02_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_TXO_SQLserver_02_properties_groupId": {
+      "value": ""
+    },
+    "PE_TXO_SQLserver_02_properties_fqdns": {
+      "value": []
+    },
+    "PE_blob_storage_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_blob_storage_properties_groupId": {
+      "value": ""
+    },
+    "PE_edp_platinum_db_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "PE_edp_platinum_db_properties_groupId": {
+      "value": ""
+    },
+    "pe_azuresql_udm_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_azuresql_udm_properties_groupId": {
+      "value": ""
+    },
+    "pe_bac_sqlserver_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_bac_sqlserver_properties_groupId": {
+      "value": ""
+    },
+    "pe_blob_storage_01t_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_blob_storage_01t_properties_groupId": {
+      "value": ""
+    },
+    "pe_dop_log_db_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_dop_log_db_properties_groupId": {
+      "value": ""
+    },
+    "pe_fin_db_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_fin_db_properties_groupId": {
+      "value": ""
+    },
+    "pe_ntfe_trods_sqlserver_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_ntfe_trods_sqlserver_properties_groupId": {
+      "value": ""
+    },
+    "pe_ntfe_trods_sqlserver_properties_fqdns": {
+      "value": []
+    },
+    "pe_software_bridge_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_software_bridge_properties_groupId": {
+      "value": ""
+    },
+    "pe_trods_lnp_sqlserver_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_trods_lnp_sqlserver_properties_groupId": {
+      "value": ""
+    },
+    "pe_trods_lnp_sqlserver_properties_fqdns": {
+      "value": []
+    },
+    "pe_trods_sqlserver_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_trods_sqlserver_properties_groupId": {
+      "value": ""
+    },
+    "pe_trods_sqlserver_properties_fqdns": {
+      "value": []
+    },
+    "pe_txo_sqlserver_01t_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_01t_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_01t_TY24_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_01t_TY24_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_01t_TY25_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_01t_TY25_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_TY24_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_TY24_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_TY25_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_02t_TY25_properties_groupId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_3t_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_txo_sqlserver_3t_properties_groupId": {
+      "value": ""
+    },
+    "pe_wc_sqlserver_properties_privateLinkResourceId": {
+      "value": ""
+    },
+    "pe_wc_sqlserver_properties_groupId": {
+      "value": ""
+    },
+    "default_properties_gp_adf_instance_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_bw_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_workspace_url_value": {
+      "value": ""
+    },
+    "default_properties_gp_trods_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_trods_extract_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_trods_keyvault_url_value": {
+      "value": ""
+    },
+    "default_properties_gp_trods_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_userdata_dbnames_value": {
+      "value": []
+    },
+    "default_properties_gp_txo_dbname_ty2026_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_servername_ty2026_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_userdata_dbnames_ty2026_value": {
+      "value": []
+    },
+    "default_properties_gp_wc_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_wc_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_tods_misc_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_tods_sqlserver_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_source_endpoint_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_source_database_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_target_endpoint_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_target_database_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_source_secret_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_target_secret_value": {
+      "value": ""
+    },
+    "default_properties_gp_tods_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_tods_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_dopstr01_blobstorage_scrt_key_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_cosmos_region_value": {
+      "value": []
+    },
+    "default_properties_gp_bw_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_bw_tax_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bw_pmt_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_dna_filesystem_hostlink_value": {
+      "value": ""
+    },
+    "default_properties_gp_dna_filesystem_username_value": {
+      "value": ""
+    },
+    "default_properties_gp_hrbs_blob_to_adls_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_hrbs_adls_to_sql_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_invoices_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_receipts_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwo_cosmos_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwo_delta_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_rwu_taxdata_stream_delta_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_rwu_nontaxdata_cosmos_to_delta_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_ntps_stream_blob_to_adls_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_ntps_stream_adls_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_taxfact_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_trs_stream_blob_to_adls_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_trs_stream_adls_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_storage_to_delta_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_orp_delta_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwl_tax_stream_blob_to_adls_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwl_tax_stream_adls_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwl_pmt_stream_blob_to_adls_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_bwl_pmt_stream_adls_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_bwo_insert_merge_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_bw_insert_merge_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_orp_insert_merge_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_rwu_insert_merge_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_software_bridge_server_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_software_bridge_db_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_dop_log_servername_value": {
+      "value": ""
+    },
+    "default_properties_gp_dop_log_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_fin_cloud_server_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_log_dbname_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_log_dbname_ty2026_value": {
+      "value": ""
+    },
+    "default_properties_gp_BWL_QA_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_blob_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_blob_ty2026_value": {
+      "value": ""
+    },
+    "default_properties_gp_blob_raw_adls_connection_string_value": {
+      "value": ""
+    },
+    "default_properties_gp_edp_platinum_db_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_edp_platinum_server_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_ete_delta_to_sql_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_ete_blob_to_delta_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_adx_frd_server_endpoint_value": {
+      "value": ""
+    },
+    "default_properties_gp_adx_frd_database_name_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_tax_delta_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_databricks_txo_stream_cluster_ID_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_tax_sql_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_pmt_blob_to_delta_stream_job_id_value": {
+      "value": ""
+    },
+    "default_properties_gp_txo_pmt_delta_to_sql_stream_job_id_value": {
+      "value": ""
+    }
+  }
+}
